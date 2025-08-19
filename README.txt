@@ -1,0 +1,1 @@
+واجهة متجر HMSH تجريبية (HTML/CSS/JS). الرفع على Vercel → New Project → Upload.
